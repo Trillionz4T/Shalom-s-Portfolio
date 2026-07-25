@@ -374,7 +374,7 @@ const projectBoards = [
     subtitle: "Mixed-Use Exhibition & Residence",
     studio: "Site analysis, massing & gallery sequence",
     description:
-      "A site bounded by a busy arterial road and a quiet residential edge, resolved as a gallery and residence that mediates between the two — replace with your own project narrative.",
+      "A site bounded by a busy arterial road and a quiet residential edge, resolved as a gallery and residence that mediates between the two.",
     panels: [
       {
         icon: "process",
@@ -403,7 +403,7 @@ const projectBoards = [
     subtitle: "High-Rise Mixed-Use",
     studio: "Business district master plan & tower design",
     description:
-      "A high-rise inserted into a dense commercial district, extending the street's public life vertically through stacked civic floors — replace with your own project narrative.",
+      "A high-rise inserted into a dense commercial district, extending the street's public life vertically through stacked civic floors.",
     panels: [
       {
         groups: [
@@ -429,7 +429,7 @@ const projectBoards = [
     subtitle: "Transit Hub & Public Plaza — Graduate Project",
     studio: "Pedestrian flow, market hall & underground concourse",
     description:
-      "A below-grade concourse and market hall that knits together a transit interchange and the street life above it — replace with your own project narrative.",
+      "A below-grade concourse and market hall that knits together a transit interchange and the street life above it.",
     leftTheme: "dark",
     panels: [
       {
